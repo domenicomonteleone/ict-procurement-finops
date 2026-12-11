@@ -1,19 +1,17 @@
 # ICT Procurement & FinOps Portfolio
-**Domenico Monteleone** · ICT & Cloud Buyer · Genova, Italy
+**Domenico Monteleone** · Senior Procurement Specialist | ICT & Cloud Procurement · Genova, Italy
 
-Projects applying data, automation and financial logic to ICT procurement,
-cloud cost management and vendor intelligence —
-built with Python and SQLite to support sourcing decisions in resource-constrained environments.
+Projects combining procurement expertise, financial analysis and technology to address challenges in ICT sourcing, cloud cost management and vendor intelligence — built with Python and SQLite to improve financial visibility, support sourcing decisions and streamline procurement processes in resource-constrained environments.
 
 ---
 
 ## About
 
-With a background in Supply Chain and Procurement, I build lightweight decision-support systems
-that replace or complement traditional S2P tools: spend analysis, budget monitoring,
-vendor classification and asset tracking.
+With over 20 years of overall experience across Pricing, Supply Chain, Operations and Procurement, I focus on connecting procurement decisions with economic analysis, process efficiency and business performance.
 
-The focus is on making cost and decisions visible — without relying on expensive SaaS platforms.
+I build lightweight decision-support tools that support and complement procurement and S2P processes, covering areas such as spend analysis, budget monitoring, vendor classification, contract tracking and asset management.
+
+My approach combines procurement knowledge, financial reasoning and data-driven methods to make costs, processes and decisions more visible — through practical solutions that do not necessarily require expensive SaaS platforms.
 
 ---
 
@@ -29,8 +27,8 @@ The focus is on making cost and decisions visible — without relying on expensi
 
 ## Core Stack
 
-**Procurement & Finance** — ICT Sourcing · Vendor Management · Contract Management · FinOps · TCO Modeling  
-**Tech** — Python · SQLite · Flask · Excel · Power Query
+**Procurement & Finance** — ICT Sourcing · Cloud Procurement · Vendor Management · Contract Management · FinOps · Spend Analysis · TCO Modeling  
+**Data & Technology** — Python · SQLite · Flask · Excel · Power Query
 
 ---
 
