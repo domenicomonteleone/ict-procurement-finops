@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -404,7 +403,37 @@
             transition: var(--transition);
         }
 
-        .card-meta a:hover { color: var(--gold); }
+        /* Link d'azione (Repository, Certificate, Report...) — outline oro */
+        .card-meta a {
+            padding: 7px 16px;
+            font-size: .76rem;
+            font-weight: 500;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            color: var(--gold);
+            border: 1px solid var(--gold-border);
+            background: transparent;
+        }
+
+        .card-meta a:hover {
+            color: var(--gold);
+            background: var(--gold-dim);
+            border-color: var(--gold);
+        }
+
+        /* CTA principale (Free download) — pieno oro */
+        .card-meta a.btn-primary {
+            color: var(--ink);
+            background: var(--gold);
+            border-color: var(--gold);
+            font-weight: 700;
+        }
+
+        .card-meta a.btn-primary:hover {
+            color: var(--ink);
+            background: #ffe44d;
+            border-color: #ffe44d;
+        }
 
         .tag {
             font-size: .7rem;
@@ -649,7 +678,7 @@
                         lightweight reporting solutions can support financial monitoring
                         without relying on expensive SaaS platforms. Full source code is
                         available on GitHub; a free download is also available on
-                        <a href="https://domenicomonteleone.com/toolkit/" target="_blank" rel="noopener">domenicomonteleone.com/toolkit/</a>.
+                        <a href="https://domenicomonteleone.com/toolkit/#ict-spend-analysis" target="_blank" rel="noopener">domenicomonteleone.com/toolkit/#ict-spend-analysis</a>.
                     </p>
 
                     <div class="card-meta">
@@ -658,10 +687,8 @@
                         <span class="tag gold"><i class="fas fa-file-excel" aria-hidden="true"></i> Excel Report</span>
                         <span class="tag muted">FinOps · Spend Analysis · Vendor Tracking</span>
 
-                        <a href="https://github.com/domenicomonteleone/ict-procurement-finops" target="_blank" rel="noopener">
-                            <i class="fab fa-github" aria-hidden="true"></i> Repository
-                        </a>
-                        <a href="https://domenicomonteleone.com/toolkit/" target="_blank" rel="noopener">
+                    
+                        <a href="https://domenicomonteleone.com/toolkit/#ict-spend-analysis" class="btn-primary" target="_blank" rel="noopener">
                             <i class="fas fa-download" aria-hidden="true"></i> Free download
                         </a>
                     </div>
@@ -682,7 +709,7 @@
                         Ownership (TCO).
 
                         Available as a free resource on
-                        <a href="https://domenicomonteleone.com/toolkit/" target="_blank" rel="noopener">domenicomonteleone.com/toolkit/</a>.
+                        <a href="https://domenicomonteleone.com/toolkit/#cmdb-ict" target="_blank" rel="noopener">domenicomonteleone.com/toolkit/#cmdb-ict</a>.
                     </p>
 
                     <div class="card-meta">
@@ -690,7 +717,7 @@
                         <span class="tag soft"><i class="fas fa-database" aria-hidden="true"></i> SQLite</span>
                         <span class="tag muted">Asset Management · TCO · Contract Tracking</span>
 
-                        <a href="https://domenicomonteleone.com/toolkit/" target="_blank" rel="noopener">
+                        <a href="https://domenicomonteleone.com/toolkit/#cmdb-ict" class="btn-primary" target="_blank" rel="noopener">
                             <i class="fas fa-download" aria-hidden="true"></i> Free download
                         </a>
                     </div>
@@ -714,7 +741,7 @@
                         <span class="tag soft"><i class="fas fa-file-excel" aria-hidden="true"></i> Excel</span>
                         <span class="tag muted">Power Query · Dashboard · KPI</span>
 
-                        <a href="https://domenicomonteleone.com/toolkit/" target="_blank" rel="noopener">
+                        <a href="https://domenicomonteleone.com/toolkit/#kpi-template" class="btn-primary" target="_blank" rel="noopener">
                             <i class="fas fa-download" aria-hidden="true"></i> Free download
                         </a>
                     </div>
@@ -760,7 +787,7 @@
                         <span class="tag soft"><i class="fas fa-database" aria-hidden="true"></i> SQLite</span>
                         <span class="tag muted">Chart.js · Cloud Cost · FinOps</span>
 
-                        <a href="https://domenicomonteleone.com/toolkit/" target="_blank" rel="noopener">
+                        <a href="https://domenicomonteleone.com/toolkit/#cloud-finops-tracker" class="btn-primary" target="_blank" rel="noopener">
                             <i class="fas fa-download" aria-hidden="true"></i> Free download
                         </a>
                     </div>
@@ -787,7 +814,7 @@
                         <span class="tag soft">Flask</span>
                         <span class="tag muted">Chart.js · JSON · Spend Analysis</span>
 
-                        <a href="https://domenicomonteleone.com/toolkit/" target="_blank" rel="noopener">
+                        <a href="https://domenicomonteleone.com/toolkit/#ict-spend-analysis" class="btn-primary" target="_blank" rel="noopener">
                             <i class="fas fa-download" aria-hidden="true"></i> Free download
                         </a>
                     </div>
@@ -816,7 +843,7 @@
                         <span class="tag soft"><i class="fas fa-database" aria-hidden="true"></i> SQLite</span>
                         <span class="tag muted">Matplotlib · Asset Mgmt · TCO</span>
 
-                        <a href="https://domenicomonteleone.com/toolkit/" target="_blank" rel="noopener">
+                        <a href="https://domenicomonteleone.com/toolkit/#cmdb-ict" class="btn-primary" target="_blank" rel="noopener">
                             <i class="fas fa-download" aria-hidden="true"></i> Free download
                         </a>
                     </div>
