@@ -1,63 +1,47 @@
 # ICT Procurement & FinOps Portfolio
 
-**Domenico Monteleone** · Senior Procurement Specialist · ICT & Cloud Procurement
+**Domenico Monteleone · Senior Procurement Specialist**
 
-A portfolio of independent analytical tools and digital applications combining procurement expertise, economic analysis and technology to support sourcing decisions, cloud cost management and business performance.
+Strategic Sourcing | Supply Chain & Business Operations | Business & Data Analysis
 
----
+Independent analytical tools, digital applications and learning projects that explore how procurement expertise, economic analysis and data can support business decisions, cost visibility and operational performance.
+
+[**Explore the online portfolio**](https://domenicomonteleone.github.io/ict-procurement-finops/)
 
 ## About
 
-My professional background spans procurement, strategic sourcing, pricing, supply chain and business operations, with a specialisation in ICT and cloud procurement.
+My professional background spans procurement, strategic sourcing, supply chain, operations and pricing in multinational, technology-driven and industrial environments, with a specialisation in ICT and cloud procurement.
 
-This portfolio explores practical approaches to procurement analytics, financial visibility, supplier management and process optimisation.
+I combine procurement knowledge with business analysis, reporting and practical digital tools to make costs, supplier performance and business processes easier to understand.
 
-The projects are intended for demonstration and learning purposes, illustrating how data and technology can support procurement processes and business decisions.
+## Portfolio scope
 
----
+- **Procurement and FinOps:** spend analysis, cloud cost management, budgeting, forecasting and procurement KPIs.
+- **Automation and reporting:** analytical dashboards and tools for ICT asset management, cost analysis and decision support.
+- **Learning and certifications:** selected coursework and capstone projects, including [Retail Demand Forecasting — Google Data Analytics Capstone](https://domenicomonteleone.github.io/ict-procurement-finops/00-retail-demand-forecasting.html).
 
-## Repository Structure
+The projects are independent demonstrations and educational work. Demonstration applications use synthetic data where indicated; learning projects may use other documented datasets. They do not represent confidential employer projects or data.
 
-| Folder | Contents |
-|---|---|
-| `01_Procurement_FinOps` | FinOps reporting, budget monitoring and spend analysis |
-| `02_Automation_Tools` | Vendor classification and SDI XML invoice processing |
-| `03_Learning_Projects` | Certification and capstone projects — Google, Rutgers and FinOps |
+## Repository structure
 
----
+| Path | Purpose |
+| --- | --- |
+| [`00_Certification_courses/`](./00_Certification_courses/) | Learning and certification project materials |
+| [`docs/`](./docs/) | Portfolio-related documentation and web materials |
+| `README.md` | Repository overview and navigation |
 
-## Areas of Focus
+The online portfolio presents a broader selection of projects. Not every application shown is distributed as source code in this repository.
 
-- ICT and Cloud Procurement
-- Procurement Analytics and Spend Analysis
-- Cloud Cost Management and FinOps
-- Supplier and Contract Management
-- Total Cost of Ownership (TCO)
-- Budget Monitoring and Forecasting
-- Process Optimisation and Automation
+## Tools and technologies
 
----
+Python · R · SQLite · Flask · Chart.js · Microsoft Excel · Power Query · Tableau · R Markdown
 
-## Tools and Technologies
+## Resources and professional links
 
-Python · SQLite · Flask · Microsoft Excel · Power Query
-
----
-
-## Free Tools & Downloads
-
-Standalone demonstration applications and templates are available on my professional website:
-
-[Toolkit — Practical Tools & Resources](https://domenicomonteleone.com/toolkit/)
-
----
-
-## Links
-
-[Online Portfolio](https://domenicomonteleone.github.io/ict-procurement-finops/) ·
-[Data Stories](https://domenicomonteleone.com/data-stories/) ·
-[Website](https://domenicomonteleone.com/) ·
-[LinkedIn](https://www.linkedin.com/in/domenicomonteleone/)
+- [Data Stories — Project Portfolio](https://domenicomonteleone.com/data-stories/)
+- [Toolkit — Tools and Resources](https://domenicomonteleone.com/toolkit/) — demonstration applications and templates available separately.
+- [Professional website](https://domenicomonteleone.com/)
+- [LinkedIn](https://www.linkedin.com/in/domenicomonteleone/)
 
 ---
 
