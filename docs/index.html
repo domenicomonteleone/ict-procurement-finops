@@ -3,8 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ICT Procurement &amp; FinOps Analytics Portfolio by Domenico Monteleone, Senior Procurement Specialist. Independent applications for ICT procurement, spend analysis, cloud cost management and vendor intelligence, developed with Python and SQLite.">
-    <title>Domenico Monteleone — ICT Procurement &amp; FinOps Portfolio</title>
+    <meta name="description" content="Independent procurement, FinOps and business analytics projects by Domenico Monteleone: spend analysis, cloud costs, reporting and decision-support tools.">
+    <title>Domenico Monteleone | ICT Procurement &amp; FinOps Portfolio</title>
+    <link rel="canonical" href="https://domenicomonteleone.github.io/ict-procurement-finops/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Domenico Monteleone | ICT Procurement &amp; FinOps Portfolio">
+    <meta property="og:description" content="Independent procurement, FinOps and business analytics projects by Domenico Monteleone: spend analysis, cloud costs, reporting and decision-support tools.">
+    <meta property="og:url" content="https://domenicomonteleone.github.io/ict-procurement-finops/">
+    <meta property="og:site_name" content="Domenico Monteleone">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:image" content="https://domenicomonteleone.github.io/ict-procurement-finops/DM_Social_OG_From_Complexity_to_Clarity_1200x630.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Blue and gold data networks converging into an ordered flow.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Domenico Monteleone | ICT Procurement &amp; FinOps Portfolio">
+    <meta name="twitter:description" content="Independent procurement, FinOps and business analytics projects by Domenico Monteleone: spend analysis, cloud costs, reporting and decision-support tools.">
+    <meta name="twitter:image" content="https://domenicomonteleone.github.io/ict-procurement-finops/DM_Social_OG_From_Complexity_to_Clarity_1200x630.png">
+    <meta name="twitter:image:alt" content="Blue and gold data networks converging into an ordered flow.">
 
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"></noscript>
@@ -12,21 +29,18 @@
 
     <style>
         :root {
-            --ink: #0a0a0f;
+            --ink: #080e19;
             --paper: #f5f2eb;
-            --gold: #FFD700;
-            --gold-dim: rgba(255,215,0,.12);
-            --gold-border: rgba(255,215,0,.22);
-            --text: rgba(245,242,235,.62);
-            --text-soft: rgba(245,242,235,.35);
-            --line: rgba(245,242,235,.07);
-            --surface: rgba(245,242,235,.03);
-            --surface-h: rgba(245,242,235,.06);
-            --paper-dim: rgba(245,242,235,.08);
-            --paper-border: rgba(245,242,235,.18);
-            --sans: 'Roboto', sans-serif;
-            --radius: 14px;
-            --transition: all 0.28s ease;
+            --gold: #ffd700;
+            --text: #d3dae4;
+            --text-soft: #aab8ca;
+            --line: #2b394a;
+            --surface: #101a28;
+            --surface-h: #142132;
+            --gold-border: #8d792d;
+            --gold-dim: #22231d;
+            --sans: 'Roboto', Arial, sans-serif;
+            --radius: 12px;
         }
 
         *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -34,571 +48,319 @@
         html {
             scroll-behavior: smooth;
             scrollbar-width: thin;
-            scrollbar-color: rgba(255,215,0,.2) transparent;
+            scrollbar-color: var(--gold-border) transparent;
         }
-
-        ::-webkit-scrollbar { width: 5px; }
-        ::-webkit-scrollbar-thumb { background: rgba(255,215,0,.2); border-radius: 3px; }
-        ::-webkit-scrollbar-track { background: transparent; }
 
         body {
             font-family: var(--sans);
-            font-weight: 300;
+            font-weight: 400;
             line-height: 1.65;
             color: var(--paper);
             background: var(--ink);
             min-height: 100vh;
-            overflow-x: hidden;
             -webkit-font-smoothing: antialiased;
         }
 
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            z-index: 0;
-            pointer-events: none;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-            opacity: .05;
-        }
-
         .container {
-            max-width: 960px;
+            max-width: 1040px;
             margin: 0 auto;
-            padding: 40px 24px 80px;
-            position: relative;
-            z-index: 1;
+            padding: 32px 24px 64px;
         }
 
-        /* HEADER */
+        /* HEADER — approved artwork, complete composition, no text overlay */
         .header {
-            border: 1px solid var(--gold-border);
-            border-radius: var(--radius);
-            background: var(--surface);
-            padding: 48px 40px 40px;
-            margin-bottom: 48px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .header::before {
-            content: '';
-            position: absolute;
-            top: -60px;
-            right: -60px;
-            width: 260px;
-            height: 260px;
-            background: radial-gradient(circle, rgba(255,215,0,.07) 0%, transparent 70%);
-            pointer-events: none;
-        }
-
-        .header-eyebrow {
-            font-size: .75rem;
-            font-weight: 500;
-            letter-spacing: .18em;
-            text-transform: uppercase;
-            color: var(--gold);
-            opacity: .8;
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .header-eyebrow::before {
-            content: '';
-            width: 28px;
-            height: 1px;
-            background: var(--gold);
-            opacity: .5;
-        }
-
-        .header h1 {
-            font-size: clamp(1.7rem, 4vw, 2.4rem);
-            font-weight: 700;
-            color: var(--paper);
-            margin-bottom: 10px;
-            letter-spacing: -.01em;
-        }
-
-        .header h1 em {
-            font-style: normal;
-            color: var(--gold);
-        }
-
-        .header-role {
-            font-size: .9rem;
-            font-weight: 500;
-            color: var(--paper);
-            letter-spacing: .04em;
-            margin-bottom: 14px;
-        }
-
-        .header-tagline {
-            font-size: 1rem;
-            color: var(--text);
-            max-width: 620px;
-            margin-bottom: 28px;
-            line-height: 1.7;
-        }
-
-        .header-pills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-bottom: 28px;
-        }
-
-        .pill {
-            font-size: .72rem;
-            font-weight: 500;
-            letter-spacing: .08em;
-            text-transform: uppercase;
-            color: var(--gold);
-            border: 1px solid var(--gold-border);
-            background: var(--gold-dim);
-            border-radius: 0;
-            padding: 5px 14px;
-        }
-
-        .pill.soft {
-            color: var(--paper);
-            border-color: var(--paper-border);
-            background: var(--paper-dim);
-            border-radius: 0;
-        }
-
-        /* HEADER LINKS */
-        .header-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            justify-content: center;
-        }
-
-        .hlink {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 7px;
-            font-size: .78rem;
-            font-weight: 500;
-            letter-spacing: .12em;
-            text-transform: uppercase;
-            color: var(--gold);
-            text-decoration: none;
-            border: 1px solid var(--gold-border);
-            border-radius: 0;
-            padding: 9px 18px;
-            background: transparent;
-            transition: var(--transition);
-        }
-
-        .hlink:hover {
-            background: var(--gold-dim);
-            border-color: var(--gold);
-        }
-
-        /* SEGMENTED NAVIGATION */
-        .nav {
-            display: flex;
-            justify-content: center;
-            margin-bottom: 40px;
-            padding: 0 4px;
-        }
-
-        .seg-wrap {
-            display: inline-flex;
-            background: rgba(245,242,235,.05);
-            border: 1px solid rgba(245,242,235,.10);
-            padding: 4px;
-            gap: 2px;
-            position: relative;
-            max-width: 100%;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-            scrollbar-width: none;
-        }
-
-        .seg-wrap::-webkit-scrollbar { display: none; }
-
-        .seg-indicator {
-            position: absolute;
-            top: 4px;
-            bottom: 4px;
-            background: var(--gold);
-            transition: left .24s ease, width .24s ease;
-            z-index: 0;
-            pointer-events: none;
-        }
-
-        .nav-btn {
-            background: none;
-            border: none;
-            cursor: pointer;
-            font-family: var(--sans);
-            font-size: .83rem;
-            font-weight: 400;
-            color: var(--text);
-            padding: 10px 22px;
-            letter-spacing: .03em;
-            transition: color .2s;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            position: relative;
-            z-index: 1;
-            white-space: nowrap;
-            flex-shrink: 0;
-        }
-
-        .nav-btn.active {
-            color: #0a0a0f;
-            font-weight: 600;
-        }
-
-        .nav-btn:hover:not(.active) { color: rgba(245,242,235,.9); }
-
-        /* SECTIONS */
-        .section {
-            display: none;
-            animation: fadeUp .4s ease both;
-        }
-
-        .section.active { display: block; }
-
-        @keyframes fadeUp {
-            from { opacity: 0; transform: translateY(18px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .section-header { margin-bottom: 28px; }
-
-        .section-label {
-            font-size: .72rem;
-            font-weight: 500;
-            letter-spacing: .18em;
-            text-transform: uppercase;
-            color: var(--gold);
-            opacity: .7;
-            margin-bottom: 8px;
-        }
-
-        .section-title {
-            font-size: 1.5rem;
-            font-weight: 600;
-            color: var(--paper);
-        }
-
-        .section-desc {
-            font-size: .9rem;
-            color: var(--text-soft);
-            margin-top: 6px;
-        }
-
-        /* DATASET NOTICE */
-        .dataset-note {
-            border: 1px solid var(--gold-border);
-            background: var(--gold-dim);
-            padding: 16px 20px;
-            margin-bottom: 28px;
-            border-radius: var(--radius);
-        }
-
-        .dataset-note p {
-            font-size: .82rem;
-            color: var(--text);
-            line-height: 1.65;
-        }
-
-        .dataset-note strong {
-            color: var(--gold);
-            font-weight: 500;
-        }
-
-        /* CARDS */
-        .cards-list {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .card {
+            --header-pad: 32px;
             border: 1px solid var(--line);
             border-radius: var(--radius);
             background: var(--surface);
-            padding: 24px 26px;
-            transition: var(--transition);
-            position: relative;
-            overflow: hidden;
+            padding: var(--header-pad);
+            margin-bottom: 28px;
         }
 
-        .card::after {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 3px;
-            height: 100%;
-            background: var(--gold);
-            opacity: 0;
-            transition: var(--transition);
+        .header-banner {
+            display: block;
+            width: calc(100% + 2 * var(--header-pad));
+            max-width: none;
+            height: auto;
+            aspect-ratio: 3 / 1;
+            object-fit: contain;
+            margin: calc(-1 * var(--header-pad)) calc(-1 * var(--header-pad)) 26px;
+            border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+            border-bottom: 1px solid var(--line);
+            background: #020813;
         }
 
-        .card:hover {
-            border-color: var(--gold-border);
-            background: var(--surface-h);
-            transform: translateX(4px);
-        }
+        /* The original labels are retained in the source but not duplicated visually. */
+        .header-eyebrow, .section-label { display: none; }
 
-        .card:hover::after { opacity: 1; }
-
-        .card-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            font-size: .68rem;
-            font-weight: 500;
-            letter-spacing: .1em;
-            text-transform: uppercase;
-            color: var(--gold);
-            opacity: .7;
-            margin-bottom: 10px;
-        }
-
-        .card-title {
-            font-size: 1.05rem;
-            font-weight: 600;
+        .header h1 {
+            font-size: clamp(1.7rem, 3.8vw, 2.45rem);
+            font-weight: 700;
             color: var(--paper);
-            margin-bottom: 10px;
+            line-height: 1.2;
+            letter-spacing: -.025em;
+            margin-bottom: 12px;
         }
 
-        .card-desc {
-            font-size: .88rem;
+        .header h1 em { font-style: normal; color: var(--gold); }
+        .header-role {
+            font-size: .95rem;
+            font-weight: 500;
+            color: var(--paper);
+            margin-bottom: 16px;
+            max-width: 85ch;
+        }
+
+        .header-tagline {
             color: var(--text);
+            max-width: 78ch;
+            font-size: 1rem;
             line-height: 1.7;
-            margin-bottom: 18px;
+            margin-bottom: 22px;
         }
 
-        .card-desc a {
-            color: var(--gold);
-            text-decoration: none;
-        }
-
-        .card-meta {
+        .header-pills, .header-links, .card-meta, .footer-links {
             display: flex;
             flex-wrap: wrap;
-            gap: 10px;
             align-items: center;
+            gap: 8px;
         }
 
-        .card-meta a,
-        .card-meta span {
+        .header-pills { margin-bottom: 22px; }
+        .pill, .tag {
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            font-size: .8rem;
-            color: var(--text-soft);
-            text-decoration: none;
-            transition: var(--transition);
-        }
-
-        /* Link d'azione (Repository, Certificate, Report...) — outline oro */
-        .card-meta a {
-            padding: 7px 16px;
-            font-size: .76rem;
+            font-size: .79rem;
+            line-height: 1.45;
             font-weight: 500;
-            letter-spacing: .1em;
-            text-transform: uppercase;
-            color: var(--gold);
-            border: 1px solid var(--gold-border);
-            background: transparent;
+            letter-spacing: .01em;
+            color: var(--text-soft);
+            border: 1px solid var(--line);
+            border-radius: 4px;
+            padding: 5px 10px;
+            max-width: 100%;
         }
+        .pill { color: var(--paper); }
+        .pill.soft, .tag.soft { color: var(--text); background: var(--ink); }
+        .tag.gold { color: var(--gold); border-color: var(--gold-border); background: var(--gold-dim); }
+        .tag.muted { color: var(--text-soft); }
 
-        .card-meta a:hover {
+        /* Shared link treatment; primary downloads stay distinctly gold. */
+        .hlink, .card-meta a, .footer-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            min-height: 44px;
+            max-width: 100%;
+            padding: 9px 15px;
+            border: 1px solid var(--gold-border);
+            border-radius: 4px;
             color: var(--gold);
+            background: transparent;
+            font-size: .86rem;
+            font-weight: 500;
+            text-decoration: none;
+            text-align: center;
+            line-height: 1.4;
+            overflow-wrap: anywhere;
+            transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+        }
+        .hlink:hover, .card-meta a:hover, .footer-links a:hover {
             background: var(--gold-dim);
             border-color: var(--gold);
         }
-
-        /* CTA principale (Free download) — pieno oro */
         .card-meta a.btn-primary {
             color: var(--ink);
             background: var(--gold);
             border-color: var(--gold);
             font-weight: 700;
+            margin-left: auto;
         }
+        .card-meta a.btn-primary:hover { background: #ffe66c; border-color: #ffe66c; }
 
-        .card-meta a.btn-primary:hover {
-            color: var(--ink);
-            background: #ffe44d;
-            border-color: #ffe44d;
-        }
-
-        .tag {
-            font-size: .7rem;
-            font-weight: 500;
-            letter-spacing: .06em;
-            padding: 3px 10px;
-            border-radius: 0;
-        }
-
-        .tag.gold {
-            border: 1px solid var(--gold-border);
-            color: var(--gold);
-            background: var(--gold-dim);
-        }
-
-        .tag.soft {
-            border: 1px solid var(--paper-border);
-            color: var(--paper);
-            background: var(--paper-dim);
-        }
-
-        .tag.muted {
-            border: 1px solid var(--line);
-            color: var(--text-soft);
-        }
-
-        /* STATS */
-        .stats {
+        /* Navigation uses direct active styling: labels stay visible even without icon fonts.
+           The legacy indicator stays in the DOM for the unchanged JavaScript. */
+        .nav { margin-bottom: 32px; }
+        .seg-wrap {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-            gap: 16px;
-            margin-top: 48px;
-            padding-top: 32px;
-            border-top: 1px solid var(--line);
-        }
-
-        .stat {
-            text-align: center;
-            padding: 20px;
-            border: 1px solid var(--line);
-            border-radius: 0;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 6px;
             background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 6px;
+            position: relative;
         }
-
-        .stat-num {
-            font-size: 1.6rem;
-            font-weight: 700;
-            color: var(--gold);
-            display: block;
-            letter-spacing: -.02em;
-        }
-
-        .stat-lbl {
-            font-size: .78rem;
-            color: var(--text-soft);
-            margin-top: 4px;
-            text-transform: uppercase;
-            letter-spacing: .08em;
-        }
-
-        .stats-note {
-            grid-column: 1 / -1;
+        .nav-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             text-align: center;
-            font-size: .72rem;
-            color: var(--text-soft);
-            margin-top: 2px;
+            gap: 8px;
+            font: 500 .9rem / 1.4 var(--sans);
+            color: var(--text);
+            background: transparent;
+            border: 1px solid transparent;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            min-height: 48px;
+            min-width: 0;
+            padding: 10px 12px;
+            white-space: normal;
+            transition: color .18s ease, background-color .18s ease, border-color .18s ease;
         }
+        .nav-btn.active { color: var(--ink); background: var(--gold); border-color: var(--gold); font-weight: 700; }
+        .nav-btn:hover:not(.active) { color: var(--gold); background: var(--ink); border-color: var(--gold-border); }
 
-        /* FOOTER */
-        .footer {
-            margin-top: 60px;
-            padding-top: 28px;
-            border-top: 1px solid var(--line);
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: flex-start;
-            gap: 28px;
+        /* Sections / project cards */
+        .section { display: block; scroll-margin-top: 16px; }
+        .section + .section { margin-top: 36px; }
+        .js-ready .section:not(.active) { display: none; }
+        .js-ready .section { margin-top: 0; }
+
+        .skip-link {
+            position: absolute;
+            left: 16px;
+            top: 8px;
+            z-index: 10;
+            padding: 10px 16px;
+            color: var(--ink);
+            background: var(--gold);
+            border-radius: 4px;
+            transform: translateY(-150%);
+            font-weight: 700;
         }
-
-        .footer-info p {
-            font-size: .82rem;
-            color: var(--text-soft);
-            line-height: 1.8;
+        .skip-link:focus { transform: none; }
+        .section-header { margin-bottom: 20px; }
+        .section-title {
+            color: var(--paper);
+            font-size: clamp(1.35rem, 3vw, 1.65rem);
+            line-height: 1.3;
+            font-weight: 700;
+            letter-spacing: -.015em;
         }
-
-        .footer-info a { color: var(--gold); text-decoration: none; }
-
-        .footer-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
+        .section-desc { color: var(--text-soft); font-size: .96rem; margin-top: 8px; max-width: 80ch; }
+        .dataset-note {
+            border: 1px solid var(--gold-border);
+            border-left: 3px solid var(--gold);
+            border-radius: 6px;
+            background: var(--gold-dim);
+            padding: 14px 18px;
+            margin-bottom: 20px;
         }
-
-        .footer-links a {
+        .dataset-note p { color: var(--text); font-size: .9rem; }
+        .dataset-note strong { color: var(--gold); font-weight: 700; }
+        .cards-list { display: grid; gap: 14px; }
+        .card {
+            min-width: 0;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            background: var(--surface);
+            padding: 24px;
+            transition: border-color .18s ease;
+        }
+        .card:hover, .card:focus-within { border-color: var(--gold-border); }
+        .card-badge {
             display: inline-flex;
             align-items: center;
             gap: 7px;
-            font-size: .82rem;
-            color: var(--text-soft);
-            text-decoration: none;
-            padding: 7px 14px;
-            border: 1px solid var(--line);
-            border-radius: 0;
-            background: var(--surface);
-            transition: var(--transition);
-        }
-
-        .footer-links a:hover {
             color: var(--gold);
-            border-color: var(--gold-border);
-            background: var(--gold-dim);
+            font-size: .77rem;
+            font-weight: 500;
+            letter-spacing: .025em;
+            margin-bottom: 8px;
+        }
+        .card-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--paper);
+            line-height: 1.35;
+            margin-bottom: 10px;
+            overflow-wrap: anywhere;
+        }
+        .card-desc {
+            font-size: .96rem;
+            color: var(--text);
+            line-height: 1.7;
+            margin-bottom: 18px;
+            max-width: 90ch;
+        }
+        .card-desc a, .footer-info a { color: var(--gold); text-decoration: underline; text-underline-offset: .15em; }
+        .card-meta { gap: 8px; }
+
+        /* Footer */
+        .footer {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--line);
+            display: grid;
+            gap: 16px;
+        }
+        .footer-info p { color: var(--text-soft); font-size: .88rem; line-height: 1.65; }
+        .footer-links a { color: var(--text-soft); border-color: var(--line); }
+        .footer-links a:hover { color: var(--gold); border-color: var(--gold-border); }
+
+        :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+        @media (max-width: 640px) {
+            .container { padding: 16px 14px 40px; }
+            .header { --header-pad: 20px; margin-bottom: 20px; }
+            .header-banner { margin-bottom: 18px; }
+            .header-role { font-size: .9rem; }
+            .header-tagline { font-size: .95rem; }
+            .nav { margin-bottom: 24px; }
+            .nav-btn { font-size: .82rem; padding: 9px 6px; flex-direction: column; gap: 4px; min-height: 54px; }
+            .card { padding: 18px; }
+            .card-meta a.btn-primary { margin-left: 0; }
+            .dataset-note { padding: 12px 14px; }
         }
 
-        /* RESPONSIVE */
-        @media (max-width: 640px) {
-            .header { padding: 32px 22px 28px; }
-            .container { padding: 24px 16px 60px; }
-            .footer { flex-direction: column; }
-            .nav-btn { padding: 10px 18px; font-size: 0; gap: 0; }
-            .nav-btn i { font-size: 1rem; }
-            .hlink { font-size: .72rem; padding: 8px 14px; }
+        @media (max-width: 360px) {
+            .container { padding-inline: 12px; }
+            .seg-wrap { grid-template-columns: 1fr; }
+            .nav-btn { flex-direction: row; font-size: .86rem; min-height: 44px; }
+            .card-meta a.btn-primary { width: 100%; }
         }
 
         @media (prefers-reduced-motion: reduce) {
-            *, ::before, ::after {
-                animation-duration: .01ms !important;
-                transition-duration: .01ms !important;
-            }
-        }
-
-        :focus-visible {
-            outline: 2px solid var(--gold);
-            outline-offset: 3px;
+            html { scroll-behavior: auto; }
+            *, ::before, ::after { animation: none !important; transition: none !important; }
         }
     </style>
 </head>
 
 <body>
+<a class="skip-link" href="#main-content">Skip to projects</a>
 <div class="container">
 
     <!-- HEADER -->
     <header class="header">
+        <img class="header-banner" src="DM_Web_Banner_From_Complexity_to_Clarity_1920x640.webp" width="1920" height="640" alt="" decoding="async">
         <p class="header-eyebrow">GitHub Portfolio</p>
 
-        <h1>ICT Procurement &amp; <em>FinOps</em> Analytics</h1>
+        <h1>ICT Procurement &amp; <em>FinOps</em> Portfolio</h1>
 
         <p class="header-role">
-            Domenico Monteleone · Senior Procurement Specialist | ICT &amp; Cloud Procurement
+            Domenico Monteleone · Senior Procurement Specialist | Strategic Sourcing | Supply Chain &amp; Business Operations | Business &amp; Data Analysis
         </p>
 
         <p class="header-tagline">
-            Projects combining procurement expertise, financial analysis and technology to address
-            challenges in ICT sourcing, cloud cost management and vendor intelligence.
-            Developed with Python, SQLite and reporting tools to improve financial visibility,
-            explore spending patterns and support procurement decision-making.
+            Independent analytical tools and digital applications combining procurement expertise,
+            economic analysis and technology to support business decisions.
+            The portfolio draws on experience in procurement, strategic sourcing, supply chain,
+            operations and pricing, with a specialisation in ICT and cloud procurement.
         </p>
 
         <div class="header-pills">
             <span class="pill">ICT Procurement</span>
-            <span class="pill">FinOps Analytics</span>
-            <span class="pill">Vendor Intelligence</span>
-            <span class="pill">TCO Modeling</span>
+            <span class="pill">Cloud FinOps</span>
+            <span class="pill">Supplier Management</span>
+            <span class="pill">TCO Analysis</span>
             <span class="pill soft">Python · SQLite</span>
-            <span class="pill soft">Decision Support</span>
+            <span class="pill soft">Business &amp; Data Analysis</span>
         </div>
 
         <nav class="header-links" aria-label="External links">
@@ -617,43 +379,40 @@
     <!-- SEGMENTED NAVIGATION -->
     <nav class="nav" aria-label="Project categories">
         <div class="seg-wrap" id="seg">
-            <div class="seg-indicator" id="seg-ind"></div>
-
-            <button class="nav-btn active" data-section="procurement-finops" type="button" aria-label="Procurement and FinOps">
+            <a class="nav-btn" href="#procurement-finops" data-section="procurement-finops" aria-controls="procurement-finops">
                 <i class="fas fa-chart-line" aria-hidden="true"></i> Procurement &amp; FinOps
-            </button>
+            </a>
 
-            <button class="nav-btn" data-section="automation-tools" type="button" aria-label="Automation and tools">
+            <a class="nav-btn" href="#automation-tools" data-section="automation-tools" aria-controls="automation-tools">
                 <i class="fas fa-cogs" aria-hidden="true"></i> Automation &amp; Tools
-            </button>
+            </a>
 
-            <button class="nav-btn" data-section="learning" type="button" aria-label="Learning and certifications">
+            <a class="nav-btn" href="#learning" data-section="learning" aria-controls="learning">
                 <i class="fas fa-graduation-cap" aria-hidden="true"></i> Learning &amp; Certs
-            </button>
+            </a>
         </div>
     </nav>
 
-    <main>
+    <main id="main-content" tabindex="-1">
 
         <!-- SECTION 1 -->
-        <section id="procurement-finops" class="section active">
+        <section id="procurement-finops" class="section" aria-labelledby="procurement-finops-title">
             <div class="section-header">
                 <p class="section-label">Section 01</p>
-                <h2 class="section-title">Procurement &amp; FinOps Analytics</h2>
+                <h2 id="procurement-finops-title" class="section-title">Procurement &amp; FinOps Analytics</h2>
                 <p class="section-desc">
-                    Independent applications and practical tools exploring how data analysis,
-                    automation and reporting can support ICT procurement decisions, cost visibility
-                    and vendor management.
+                    Independent tools for ICT procurement, spend analysis, financial monitoring,
+                    asset management and supplier performance. The projects illustrate how
+                    procurement analytics and reporting can support decision-making.
                 </p>
             </div>
 
             <div class="dataset-note">
                 <p>
                     <strong>About the data:</strong>
-                    All datasets used in the applications and dashboards are synthetic,
-                    created for demonstration and testing purposes. They do not contain real
-                    company data or confidential business information. The projects illustrate
-                    application features, analytical methods and potential procurement use cases.
+                    The demonstration applications and dashboards use synthetic data for
+                    testing and learning purposes, not real company data or confidential
+                    business information. The learning projects are presented separately.
                 </p>
             </div>
 
@@ -664,20 +423,13 @@
                     <h3 class="card-title">FinOps Budget Intelligence System</h3>
 
                     <p class="card-desc">
-                        An automated FinOps reporting system developed to explore how financial
-                        data processing can support ICT procurement and cloud cost management.
-                        Built with Python and SQLite, the application classifies expenditure by
-                        supplier, category (OPEX/CAPEX) and recurrence type, making spending
-                        patterns and budget information easier to analyse.
+                        An automated reporting tool for ICT procurement and cloud cost management.
+                        Built with Python and SQLite, it classifies expenditure by supplier,
+                        category (OPEX/CAPEX) and recurrence type.
 
-                        It generates a multi-sheet Excel report featuring spending trends,
-                        year-over-year comparisons, budget versus forecast analysis and alerts
-                        for significant cost deviations.
-
-                        The system uses synthetic demonstration data and illustrates how
-                        lightweight reporting solutions can support financial monitoring
-                        without relying on expensive SaaS platforms. Full source code is
-                        available on GitHub.
+                        It generates multi-sheet Excel reports with spending trends, year-on-year
+                        comparisons, budget versus forecast analysis and alerts for cost deviations.
+                        The synthetic dataset illustrates financial monitoring and spend analysis.
                     </p>
 
                     <div class="card-meta">
@@ -687,26 +439,21 @@
                         <span class="tag muted">FinOps · Spend Analysis · Vendor Tracking</span>
 
                     
-                        <a href="https://domenicomonteleone.com/toolkit/#ict-spend-analysis" class="btn-primary" target="_blank" rel="noopener">
-                            <i class="fas fa-download" aria-hidden="true"></i> Free download
+                        <a href="https://domenicomonteleone.com/toolkit/#ict-spend-analysis" target="_blank" rel="noopener">
+                            <i class="fas fa-external-link-alt" aria-hidden="true"></i> Related: ICT Spend Analysis
                         </a>
                     </div>
                 </article>
 
                 <article class="card">
-                    <p class="card-badge"><i class="fas fa-building" aria-hidden="true"></i> Supplier intelligence</p>
+                    <p class="card-badge"><i class="fas fa-building" aria-hidden="true"></i> Asset management</p>
                     <h3 class="card-title">CMDB — ICT Asset Analytics Tool</h3>
 
                     <p class="card-desc">
-                        A Configuration Management Database built with Python and SQLite to
-                        organize information about ICT assets, software licenses and vendor
-                        contracts.
-
-                        The application includes synthetic data generation for testing and
-                        demonstration purposes, together with a reporting layer designed to
-                        explore procurement planning, renewal management and Total Cost of
-                        Ownership (TCO).
-
+                        A Configuration Management Database (CMDB) built with Python and SQLite
+                        to organise information on ICT assets, software licences and supplier contracts.
+                        It includes synthetic data generation and reporting to explore procurement
+                        planning, contract renewals and Total Cost of Ownership (TCO).
                     </p>
 
                     <div class="card-meta">
@@ -714,8 +461,8 @@
                         <span class="tag soft"><i class="fas fa-database" aria-hidden="true"></i> SQLite</span>
                         <span class="tag muted">Asset Management · TCO · Contract Tracking</span>
 
-                        <a href="https://domenicomonteleone.com/toolkit/#cmdb-ict" class="btn-primary" target="_blank" rel="noopener">
-                            <i class="fas fa-download" aria-hidden="true"></i> Free download
+                        <a href="https://domenicomonteleone.com/toolkit/#cmdb-ict" target="_blank" rel="noopener">
+                            <i class="fas fa-external-link-alt" aria-hidden="true"></i> Related: CMDB Dashboard
                         </a>
                     </div>
                 </article>
@@ -725,20 +472,17 @@
                     <h3 class="card-title">KPI Procurement Excel Template</h3>
 
                     <p class="card-desc">
-                        An Excel dashboard template with interactive charts to organize and
-                        monitor procurement and supply chain KPIs, including supplier performance
-                        indicators.
-
-                        Built with Power Query to support data transformation and refresh.
-                        A practical starting point for teams looking to structure procurement
-                        reporting without dedicated BI tooling.
+                        An interactive Excel dashboard template for monitoring procurement and
+                        supply chain KPIs, including supplier performance indicators.
+                        Power Query supports data transformation and refresh, providing a practical
+                        framework for procurement reporting.
                     </p>
 
                     <div class="card-meta">
                         <span class="tag soft"><i class="fas fa-file-excel" aria-hidden="true"></i> Excel</span>
                         <span class="tag muted">Power Query · Dashboard · KPI</span>
 
-                        <a href="https://domenicomonteleone.com/toolkit/#kpi-template" class="btn-primary" target="_blank" rel="noopener">
+                        <a aria-label="Free download — KPI Procurement Excel Template (email confirmation required)" href="https://domenicomonteleone.com/toolkit/#kpi-template" class="btn-primary" target="_blank" rel="noopener">
                             <i class="fas fa-download" aria-hidden="true"></i> Free download
                         </a>
                     </div>
@@ -748,15 +492,14 @@
         </section>
 
         <!-- SECTION 2 -->
-        <section id="automation-tools" class="section">
+        <section id="automation-tools" class="section" aria-labelledby="automation-tools-title">
             <div class="section-header">
                 <p class="section-label">Section 02</p>
-                <h2 class="section-title">Automation &amp; Reporting Tools</h2>
+                <h2 id="automation-tools-title" class="section-title">Automation &amp; Reporting Tools</h2>
                 <p class="section-desc">
-                    Independent web applications and dashboards exploring automation,
-                    data analysis and reporting for ICT spend monitoring, asset management
-                    and cloud cost visibility. Demonstration datasets are synthetic.
-                    Free downloads are available on the toolkit page.
+                    Independent web applications illustrating how automation and data analysis
+                    can support ICT spend monitoring, asset management and cloud cost visibility.
+                    Demonstration datasets are synthetic. Free downloads are available on the toolkit page.
                 </p>
             </div>
 
@@ -767,15 +510,10 @@
                     <h3 class="card-title">Cloud FinOps Tracker</h3>
 
                     <p class="card-desc">
-                        A Python and Flask application with an SQLite database for exploring
-                        cloud expenditure monitoring.
-
-                        It segments costs by provider (AWS, Azure and Google Cloud), service
-                        and project tag, compares expenditure against monthly budgets and
-                        visualizes usage trends through Chart.js.
-
-                        Includes a synthetic dataset of approximately 550 records covering
-                        2024–2025 for demonstration and testing purposes.
+                        A Python and Flask application with an SQLite database for cloud cost analysis.
+                        It segments expenditure by provider (AWS, Azure and Google Cloud), service
+                        and project tag, compares costs against monthly budgets and visualises trends
+                        through Chart.js. The application uses synthetic demonstration data.
                     </p>
 
                     <div class="card-meta">
@@ -784,7 +522,7 @@
                         <span class="tag soft"><i class="fas fa-database" aria-hidden="true"></i> SQLite</span>
                         <span class="tag muted">Chart.js · Cloud Cost · FinOps</span>
 
-                        <a href="https://domenicomonteleone.com/toolkit/#cloud-finops-tracker" class="btn-primary" target="_blank" rel="noopener">
+                        <a aria-label="Free download — Cloud FinOps Tracker (email confirmation required)" href="https://domenicomonteleone.com/toolkit/#cloud-finops-tracker" class="btn-primary" target="_blank" rel="noopener">
                             <i class="fas fa-download" aria-hidden="true"></i> Free download
                         </a>
                     </div>
@@ -795,15 +533,11 @@
                     <h3 class="card-title">ICT Spend Analysis Dashboard</h3>
 
                     <p class="card-desc">
-                        A Python and Flask application for exploring ICT expenditure and
-                        spending patterns.
-
-                        It breaks down expenditure by category (cloud, software, hardware,
-                        security and ICT services), compares actuals against monthly budgets,
-                        tracks year-over-year variance and analyses supplier concentration
-                        through a Pareto curve.
-
-                        Includes a synthetic dataset for demonstration purposes.
+                        A Python and Flask application for analysing ICT expenditure across cloud,
+                        software, hardware, security and ICT services.
+                        It compares actual expenditure against monthly budgets, tracks year-on-year
+                        variance and explores supplier concentration through a Pareto curve.
+                        The application uses a synthetic demonstration dataset.
                     </p>
 
                     <div class="card-meta">
@@ -811,7 +545,7 @@
                         <span class="tag soft">Flask</span>
                         <span class="tag muted">Chart.js · JSON · Spend Analysis</span>
 
-                        <a href="https://domenicomonteleone.com/toolkit/#ict-spend-analysis" class="btn-primary" target="_blank" rel="noopener">
+                        <a aria-label="Free download — ICT Spend Analysis Dashboard (email confirmation required)" href="https://domenicomonteleone.com/toolkit/#ict-spend-analysis" class="btn-primary" target="_blank" rel="noopener">
                             <i class="fas fa-download" aria-hidden="true"></i> Free download
                         </a>
                     </div>
@@ -822,16 +556,10 @@
                     <h3 class="card-title">CMDB — ICT Analytics Dashboard</h3>
 
                     <p class="card-desc">
-                        A full-stack Python and Flask dashboard for visualizing ICT asset
-                        information, software licenses, contracts, supplier data and
-                        datacenter energy indicators.
-
-                        It includes randomly generated synthetic data for immediate testing
-                        and demonstration.
-
-                        This dashboard complements the CMDB — ICT Asset Analytics Tool
-                        presented in the Procurement &amp; FinOps section, with a focus on
-                        reporting and data visualization.
+                        A Python and Flask dashboard for visualising ICT assets, software licences,
+                        contracts, supplier information and data centre energy indicators.
+                        It complements the CMDB — ICT Asset Analytics Tool with a focus on reporting
+                        and data visualisation. Synthetic data is provided for demonstration and testing.
                     </p>
 
                     <div class="card-meta">
@@ -840,7 +568,7 @@
                         <span class="tag soft"><i class="fas fa-database" aria-hidden="true"></i> SQLite</span>
                         <span class="tag muted">Matplotlib · Asset Mgmt · TCO</span>
 
-                        <a href="https://domenicomonteleone.com/toolkit/#cmdb-ict" class="btn-primary" target="_blank" rel="noopener">
+                        <a aria-label="Free download — CMDB — ICT Analytics Dashboard (email confirmation required)" href="https://domenicomonteleone.com/toolkit/#cmdb-ict" class="btn-primary" target="_blank" rel="noopener">
                             <i class="fas fa-download" aria-hidden="true"></i> Free download
                         </a>
                     </div>
@@ -850,14 +578,13 @@
         </section>
 
         <!-- SECTION 3 -->
-        <section id="learning" class="section">
+        <section id="learning" class="section" aria-labelledby="learning-title">
             <div class="section-header">
                 <p class="section-label">Section 03</p>
-                <h2 class="section-title">Learning &amp; Certifications</h2>
+                <h2 id="learning-title" class="section-title">Learning &amp; Certifications</h2>
                 <p class="section-desc">
-                    Selected coursework and capstone projects developed through professional
-                    learning programmes, applying analytical and strategic methods to business,
-                    supply chain and technology-related challenges.
+                    Selected coursework and capstone projects applying analytical and strategic
+                    methods to procurement, supply chain, cloud cost management and business decisions.
                 </p>
             </div>
 
@@ -865,23 +592,24 @@
 
                 <article class="card">
                     <p class="card-badge"><i class="fas fa-certificate" aria-hidden="true"></i> Coursera · Google</p>
-                    <h3 class="card-title">Google Data Analytics — Capstone Project</h3>
+                    <h3 class="card-title">Retail Demand Forecasting — Google Data Analytics Capstone</h3>
 
                     <p class="card-desc">
-                        Final project for Google's Data Analytics Professional Certificate.
-                        Applies the six-phase methodology
-                        (Ask → Prepare → Process → Analyze → Share → Act)
-                        to a retail demand forecasting case study.
+                        Final project for the Google Data Analytics Professional Certificate.
+                        This retail case study applies the six-phase data analysis methodology
+                        to explore historical sales, demand patterns and forecasting.
+                        The analysis uses R and R Markdown, including moving averages and an
+                        interactive Tableau dashboard. The project is educational.
                     </p>
 
                     <div class="card-meta">
-                        <a href="00-retail-demand-forecasting.html" target="_blank" rel="noopener noreferrer">
+                        <a aria-label="Project Report — Retail Demand Forecasting — Google Data Analytics Capstone" href="https://domenicomonteleone.github.io/ict-procurement-finops/00-retail-demand-forecasting.html" target="_blank" rel="noopener noreferrer">
                             <i class="fas fa-chart-line" aria-hidden="true"></i> Project Report
                         </a>
-                        <a href="https://github.com/domenicomonteleone/ict-procurement-finops/tree/main/00_Certification_courses/00_Google-Data-Analytics" target="_blank" rel="noopener noreferrer">
+                        <a aria-label="Repository — Retail Demand Forecasting — Google Data Analytics Capstone" href="https://github.com/domenicomonteleone/ict-procurement-finops/tree/main/00_Certification_courses/00_Google-Data-Analytics" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-github" aria-hidden="true"></i> Repository
                         </a>
-                        <a href="https://www.coursera.org/account/accomplishments/professional-cert/7DGPJOGQ0ZPU" target="_blank" rel="noopener noreferrer">
+                        <a aria-label="Certificate — Retail Demand Forecasting — Google Data Analytics Capstone" href="https://www.coursera.org/account/accomplishments/professional-cert/7DGPJOGQ0ZPU" target="_blank" rel="noopener noreferrer">
                             <i class="fas fa-certificate" aria-hidden="true"></i> Certificate
                         </a>
                     </div>
@@ -892,19 +620,17 @@
                     <h3 class="card-title">Supply Chain Management Specialization — Capstone</h3>
 
                     <p class="card-desc">
-                        Strategic Supply Chain &amp; Sourcing Plan for a medical technology
-                        company, developed as the final project for Rutgers' Supply Chain
-                        Management Specialization.
-
-                        The project explores procurement strategy, supplier selection and
-                        cost management in a regulated-industry context.
+                        An educational strategic supply chain and sourcing plan for a medical
+                        technology company, developed as the final project for Rutgers’ Supply Chain
+                        Management Specialization. The case study explores procurement strategy,
+                        supplier selection and cost management in a regulated-industry context.
                     </p>
 
                     <div class="card-meta">
-                        <a href="https://www.youtube.com/watch?v=K3xFGajRr7Y" target="_blank" rel="noopener noreferrer">
+                        <a aria-label="Presentation — Supply Chain Management Specialization — Capstone" href="https://www.youtube.com/watch?v=K3xFGajRr7Y" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-youtube" aria-hidden="true"></i> Presentation
                         </a>
-                        <a href="https://www.coursera.org/account/accomplishments/specialization/SJOQEOCJAJU3" target="_blank" rel="noopener noreferrer">
+                        <a aria-label="Certificate — Supply Chain Management Specialization — Capstone" href="https://www.coursera.org/account/accomplishments/specialization/SJOQEOCJAJU3" target="_blank" rel="noopener noreferrer">
                             <i class="fas fa-certificate" aria-hidden="true"></i> Certificate
                         </a>
                     </div>
@@ -915,16 +641,14 @@
                     <h3 class="card-title">Cloud FinOps Specialization</h3>
 
                     <p class="card-desc">
-                        Specialization covering cloud cost management frameworks, FinOps
-                        principles and cloud expenditure optimization practices.
-
-                        The programme provides methods and concepts for understanding cloud
-                        spending, financial accountability and collaboration between technology
-                        and finance teams.
+                        Professional learning programme covering cloud cost management frameworks,
+                        FinOps principles and expenditure optimisation.
+                        It explores cost visibility, financial accountability and collaboration
+                        between technology and finance teams.
                     </p>
 
                     <div class="card-meta">
-                        <a href="https://www.coursera.org/account/accomplishments/specialization/AZ2NPLUTANUZ" target="_blank" rel="noopener noreferrer">
+                        <a aria-label="Certificate — Cloud FinOps Specialization" href="https://www.coursera.org/account/accomplishments/specialization/AZ2NPLUTANUZ" target="_blank" rel="noopener noreferrer">
                             <i class="fas fa-certificate" aria-hidden="true"></i> Certificate
                         </a>
                         <span class="tag gold">FinOps · Cloud Cost · IaaS/PaaS</span>
@@ -936,41 +660,14 @@
 
     </main>
 
-    <!-- STATS -->
-    <div class="stats">
-        <div class="stat">
-            <span class="stat-num">€1M+</span>
-            <span class="stat-lbl">ICT spend scope</span>
-        </div>
-
-        <div class="stat">
-            <span class="stat-num">40+</span>
-            <span class="stat-lbl">Suppliers monitored</span>
-        </div>
-
-        <div class="stat">
-            <span class="stat-num">1.9K+</span>
-            <span class="stat-lbl">Transactions processed</span>
-        </div>
-
-        <div class="stat">
-            <span class="stat-num">4</span>
-            <span class="stat-lbl">Tools developed</span>
-        </div>
-
-        <p class="stats-note">
-            Professional experience figures and independent project demonstration data.
-        </p>
-    </div>
-
     <!-- FOOTER -->
     <footer class="footer">
         <div class="footer-info">
             <p>
-                &copy; <span id="yr"></span>
+                &copy; <span id="yr">2025–2026</span>
                 <a href="https://domenicomonteleone.com">Domenico Monteleone</a>
             </p>
-            <p>Senior Procurement Specialist · ICT &amp; Cloud Procurement · Genova, Italy</p>
+            <p>Senior Procurement Specialist · Strategic Sourcing · Supply Chain &amp; Business Operations · Business &amp; Data Analysis</p>
         </div>
 
         <div class="footer-links">
@@ -1006,63 +703,59 @@
         }
     })();
 
-    // Segmented navigation
-    const segBtns = document.querySelectorAll('.nav-btn');
-    const segInd = document.getElementById('seg-ind');
-    const segWrap = document.getElementById('seg');
+    // Progressive navigation: regular fragment links remain usable without JavaScript.
+    (function () {
+        const nav = Array.from(document.querySelectorAll('.nav-btn[data-section]'));
+        const sections = Array.from(document.querySelectorAll('main > .section'));
+        const main = document.getElementById('main-content');
+        if (!nav.length || nav.length !== sections.length || !main) return;
 
-    function moveIndicator(btn) {
-        if (!segInd || !btn) return;
+        const targets = new Map(sections.map(section => [section.id, section]));
+        if (targets.size !== sections.length || nav.some(link => !targets.has(link.dataset.section))) return;
+        const first = nav[0].dataset.section;
+        let current = first;
 
-        segInd.style.left = btn.offsetLeft + 'px';
-        segInd.style.width = btn.offsetWidth + 'px';
-    }
-
-    function updateActiveSection(btn) {
-        const target = btn.dataset.section;
-        const targetSection = document.getElementById(target);
-
-        if (!targetSection) return;
-
-        segBtns.forEach(b => {
-            b.classList.remove('active');
-            b.removeAttribute('aria-current');
-        });
-
-        document.querySelectorAll('.section').forEach(section => {
-            section.classList.remove('active');
-        });
-
-        btn.classList.add('active');
-        btn.setAttribute('aria-current', 'page');
-        targetSection.classList.add('active');
-
-        moveIndicator(btn);
-    }
-
-    window.addEventListener('load', () => {
-        const active = document.querySelector('.nav-btn.active');
-
-        if (active) moveIndicator(active);
-
-        if ('ResizeObserver' in window && segWrap) {
-            const ro = new ResizeObserver(() => {
-                const current = document.querySelector('.nav-btn.active');
-                if (current) moveIndicator(current);
+        function activate(id) {
+            if (!targets.has(id)) return;
+            current = id;
+            nav.forEach(link => {
+                const selected = link.dataset.section === id;
+                link.classList.toggle('active', selected);
+                if (selected) link.setAttribute('aria-current', 'location');
+                else link.removeAttribute('aria-current');
             });
-
-            ro.observe(segWrap);
-        } else {
-            window.addEventListener('resize', () => {
-                const current = document.querySelector('.nav-btn.active');
-                if (current) moveIndicator(current);
-            });
+            sections.forEach(section => section.classList.toggle('active', section.id === id));
         }
-    });
 
-    segBtns.forEach(btn => {
-        btn.addEventListener('click', () => updateActiveSection(btn));
-    });
+        function syncFragment() {
+            const id = window.location.hash.slice(1);
+            if (targets.has(id)) activate(id);
+            else if (!id) activate(first);
+            else activate(current);
+        }
+
+        nav.forEach(link => {
+            link.addEventListener('click', event => {
+                if (event.defaultPrevented || event.button !== 0 || event.metaKey ||
+                    event.ctrlKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                const id = link.dataset.section;
+                activate(id);
+                const fragment = '#' + id;
+                if (window.location.hash === fragment) return;
+                try {
+                    window.history.pushState(null, '', fragment);
+                } catch (_) {
+                    window.location.hash = fragment;
+                }
+            });
+        });
+
+        window.addEventListener('hashchange', syncFragment);
+        window.addEventListener('popstate', syncFragment);
+        syncFragment();
+        document.documentElement.classList.add('js-ready');
+    })();
 </script>
 
 </body>
