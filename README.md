@@ -1,17 +1,18 @@
 # ICT Procurement & FinOps Portfolio
-**Domenico Monteleone** · Senior Procurement Specialist | ICT & Cloud Procurement · Genova, Italy
 
-Projects combining procurement expertise, financial analysis and technology to address challenges in ICT sourcing, cloud cost management and vendor intelligence — built with Python and SQLite to improve financial visibility, support sourcing decisions and streamline procurement processes in resource-constrained environments.
+**Domenico Monteleone** · Senior Procurement Specialist · ICT & Cloud Procurement
+
+A portfolio of independent analytical tools and digital applications combining procurement expertise, economic analysis and technology to support sourcing decisions, cloud cost management and business performance.
 
 ---
 
 ## About
 
-With over 20 years of overall experience across Pricing, Supply Chain, Operations and Procurement, I focus on connecting procurement decisions with economic analysis, process efficiency and business performance.
+My professional background spans procurement, strategic sourcing, pricing, supply chain and business operations, with a specialisation in ICT and cloud procurement.
 
-I build lightweight decision-support tools that support and complement procurement and S2P processes, covering areas such as spend analysis, budget monitoring, vendor classification, contract tracking and asset management.
+This portfolio explores practical approaches to procurement analytics, financial visibility, supplier management and process optimisation.
 
-My approach combines procurement knowledge, financial reasoning and data-driven methods to make costs, processes and decisions more visible — through practical solutions that do not necessarily require expensive SaaS platforms.
+The projects are intended for demonstration and learning purposes, illustrating how data and technology can support procurement processes and business decisions.
 
 ---
 
@@ -19,29 +20,45 @@ My approach combines procurement knowledge, financial reasoning and data-driven 
 
 | Folder | Contents |
 |---|---|
-| `01_Procurement_FinOps` | FinOps reporting system, budget monitoring, spend analysis |
-| `02_Automation_Tools` | Vendor classification pipeline, SDI XML invoice importer |
-| `03_Learning_Projects` | Certification capstone projects (Google, Rutgers, FinOps) |
+| `01_Procurement_FinOps` | FinOps reporting, budget monitoring and spend analysis |
+| `02_Automation_Tools` | Vendor classification and SDI XML invoice processing |
+| `03_Learning_Projects` | Certification and capstone projects — Google, Rutgers and FinOps |
 
 ---
 
-## Core Stack
+## Areas of Focus
 
-**Procurement & Finance** — ICT Sourcing · Cloud Procurement · Vendor Management · Contract Management · FinOps · Spend Analysis · TCO Modeling  
-**Data & Technology** — Python · SQLite · Flask · Excel · Power Query
+- ICT and Cloud Procurement
+- Procurement Analytics and Spend Analysis
+- Cloud Cost Management and FinOps
+- Supplier and Contract Management
+- Total Cost of Ownership (TCO)
+- Budget Monitoring and Forecasting
+- Process Optimisation and Automation
+
+---
+
+## Tools and Technologies
+
+Python · SQLite · Flask · Microsoft Excel · Power Query
 
 ---
 
 ## Free Tools & Downloads
 
-Standalone applications and templates are available as free downloads on the toolkit page:
+Standalone demonstration applications and templates are available on my professional website:
 
-[domenicomonteleone.com/toolkit](https://domenicomonteleone.com/toolkit/)
+[Toolkit — Practical Tools & Resources](https://domenicomonteleone.com/toolkit/)
 
 ---
 
 ## Links
 
-[Portfolio](https://domenicomonteleone.github.io/ict-procurement-finops/) ·
+[Online Portfolio](https://domenicomonteleone.github.io/ict-procurement-finops/) ·
+[Data Stories](https://domenicomonteleone.com/data-stories/) ·
 [Website](https://domenicomonteleone.com/) ·
 [LinkedIn](https://www.linkedin.com/in/domenicomonteleone/)
+
+---
+
+*From complexity to clarity — connecting data, costs and business decisions.*
